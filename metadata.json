@@ -1,0 +1,6 @@
+{
+  "name": "TECH VISTA ’26 – AI-Powered PPT Competition",
+  "description": "Official event website for TECH VISTA ’26 – AI-Powered PPT Competition organised by the Department of Computer Science and Applications, Gandhigram Rural Institute.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
